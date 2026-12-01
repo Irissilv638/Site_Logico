@@ -4,7 +4,7 @@
 
 Site educativo e interativo, em formato de jogo, que ensina **noções de lógica**: proposições, conectivos, tabelas-verdade e quantificadores. Projeto da avaliação **AV3** da disciplina *Modelagem e Simulação Matemática* (Prof. Marcelo Lopes, Turma C).
 
-🔗 **Site:** [link do site]
+🔗 **Site:** [https://irissilv638.github.io/Site_Logico/]
 
 ## Sumário
 
